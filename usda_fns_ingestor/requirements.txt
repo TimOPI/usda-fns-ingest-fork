@@ -48,7 +48,7 @@ requests==2.31.0
 rfc3986==2.0.0
 rpds-py==0.10.3
 s3transfer==0.7.0
-simpleeval==0.9.13
+simpleeval==1.0.5
 six==1.16.0
 SQLAlchemy==2.0.2
 sqlparse==0.4.4
